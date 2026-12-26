@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1, "id": "desmembrar", "version": "${version}", "name": "Desmembrar Mobs",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.desmembrar.Desmembrar"],
+    "client": ["com.example.desmembrar.client.DesmembrarClient"]
+  },
+  "mixins": [{ "config": "desmembrar.mixins.json", "environment": "client" }],
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}

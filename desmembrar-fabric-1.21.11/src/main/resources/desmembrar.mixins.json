@@ -1,0 +1,5 @@
+{
+  "required": true, "package": "com.example.desmembrar.client.mixin", "compatibilityLevel": "JAVA_21",
+  "client": ["StateMixin", "RendererMixin", "ModelCommandMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

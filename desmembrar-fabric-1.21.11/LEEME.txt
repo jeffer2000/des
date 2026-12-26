@@ -1,0 +1,10 @@
+DESMEMBRAR MOBS - Fabric 1.21.11
+
+Compilar (necesitas JDK 21 e internet; la primera vez tarda):
+  Windows:    gradlew.bat build
+  Mac/Linux:  sh gradlew build
+El mod queda en build/libs/ (usa el .jar que NO dice "sources").
+Copialo a .minecraft/mods junto con Fabric API para 1.21.11.
+
+Controles: apunta a un mob de cerca y pulsa G para agarrarlo (G otra vez lo suelta).
+Pulsa R para arrancar: brazo, brazo, pierna, pierna y cabeza.
